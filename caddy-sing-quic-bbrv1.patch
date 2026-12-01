@@ -102,7 +102,7 @@ index 932e52b3..bd881956 100644
  golang.org/x/crypto v0.0.0-20190308221718-c2843e01d9a2/go.mod h1:djNgcEr1/C05ACkg1iLfiJU5Ep61QUkGW8qpdssI0+w=
  golang.org/x/crypto v0.0.0-20210921155107-089bfa567519/go.mod h1:GvvjBRRGRdwPK5ydBHafDWAxML/pGHZbMvKqRZ5+Abc=
 diff --git a/listeners.go b/listeners.go
-index b5fc8f9e..72c048dd 100644
+index b5fc8f9e..a50cfd8d 100644
 --- a/listeners.go
 +++ b/listeners.go
 @@ -29,9 +29,9 @@ import (
@@ -114,10 +114,19 @@ index b5fc8f9e..72c048dd 100644
 -	h3qlog "github.com/quic-go/quic-go/http3/qlog"
 +	"github.com/sagernet/quic-go"
 +	"github.com/sagernet/quic-go/http3"
-+	h3qlog "github.com/sagernet/quic-go/http3/qlog"
++	qlog "github.com/sagernet/quic-go/qlog"
  	"go.uber.org/zap"
  	"golang.org/x/time/rate"
  
+@@ -487,7 +487,7 @@ func (na NetworkAddress) ListenQUIC(ctx context.Context, portOffset uint, config
+ 			&quic.Config{
+ 				InitialPacketSize: 1200,
+ 				Allow0RTT:         allow0rtt,
+-				Tracer:            h3qlog.DefaultConnectionTracer,
++				Tracer:            qlog.DefaultConnectionTracer,
+ 			},
+ 		)
+ 		if err != nil {
 diff --git a/modules/caddyhttp/reverseproxy/httptransport.go b/modules/caddyhttp/reverseproxy/httptransport.go
 index 78544257..77dfc85f 100644
 --- a/modules/caddyhttp/reverseproxy/httptransport.go
