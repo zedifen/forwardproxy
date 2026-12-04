@@ -1,5 +1,5 @@
 diff --git a/go.mod b/go.mod
-index 0673617f..111505a5 100644
+index 0673617f..3f68c83b 100644
 --- a/go.mod
 +++ b/go.mod
 @@ -22,7 +22,9 @@ require (
@@ -9,7 +9,7 @@ index 0673617f..111505a5 100644
 -	github.com/quic-go/quic-go v0.63.0
 +	github.com/quic-go/quic-go v0.66.0
 +	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
-+	github.com/sagernet/sing-quic v0.7.2-0.20261130062013-fc401f541d5e
++	github.com/sagernet/sing-quic v0.7.2-0.20261203141856-2c66a5f5ee95
  	github.com/smallstep/certificates v0.30.2
  	github.com/smallstep/nosql v0.8.0
  	github.com/smallstep/truststore v0.13.0
@@ -45,7 +45,7 @@ index 0673617f..111505a5 100644
  	golang.org/x/oauth2 v0.37.0 // indirect
  	google.golang.org/api v0.298.0 // indirect
 diff --git a/go.sum b/go.sum
-index 932e52b3..bd881956 100644
+index 932e52b3..f8954ae9 100644
 --- a/go.sum
 +++ b/go.sum
 @@ -50,6 +50,8 @@ github.com/alecthomas/chroma/v2 v2.27.0/go.mod h1:NjJ3ciIgrqBNeIkWZ4e46nseoLDslx
@@ -85,8 +85,8 @@ index 932e52b3..bd881956 100644
 +github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1/go.mod h1:Zo98Ai4X4V5LfA+9lieDJyoYRQlhMQBvVSWQgD2uNe4=
 +github.com/sagernet/sing v0.9.7-0.20261130041551-abc96ebc087c h1:PQCX8Y6O6Q4rGYfOzEXtvBAkRU9L0sZzlncM0g32eO8=
 +github.com/sagernet/sing v0.9.7-0.20261130041551-abc96ebc087c/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
-+github.com/sagernet/sing-quic v0.7.2-0.20261130062013-fc401f541d5e h1:2GYT06ZFJ/uhWcH4s9XarWmrCq78BIgmN+j+NjQD2lI=
-+github.com/sagernet/sing-quic v0.7.2-0.20261130062013-fc401f541d5e/go.mod h1:KeWhvh2LMLjXS92V6DYVdH2xcjHaA1psaCcN2XVEdAk=
++github.com/sagernet/sing-quic v0.7.2-0.20261203141856-2c66a5f5ee95 h1:wfGeEsD/Ev7hXydpRmWF1oqPzGtEedhPeMVIGczL+Ug=
++github.com/sagernet/sing-quic v0.7.2-0.20261203141856-2c66a5f5ee95/go.mod h1:KeWhvh2LMLjXS92V6DYVdH2xcjHaA1psaCcN2XVEdAk=
  github.com/schollz/jsonstore v1.1.0 h1:WZBDjgezFS34CHI+myb4s8GGpir3UMpy7vWoCeO0n6E=
  github.com/schollz/jsonstore v1.1.0/go.mod h1:15c6+9guw8vDRyozGjN3FoILt0wpruJk9Pi66vjaZfg=
  github.com/shopspring/decimal v1.4.0 h1:bxl37RwXBklmTi0C79JfXCEBD1cqqHt0bbgBAGFp81k=
