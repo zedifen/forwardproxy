@@ -38,7 +38,13 @@ jobs:
           tar cJf ${{ env.BUNDLE }}.tar.xz ${{ env.BUNDLE }}
           openssl sha256 ./caddy >sha256sum.txt
           echo "SHA256SUM=$(cut -d' ' -f2 sha256sum.txt)" >>$GITHUB_ENV
-      - uses: actions/upload-artifact@v6
+      - name: Upload bundle artifact
+        uses: actions/upload-artifact@v7
+        with:
+          path: ${{ env.BUNDLE }}.tar.xz
+          archive: false
+      - name: Upload caddy sha256
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ env.BUNDLE }}.tar.xz caddy executable sha256 ${{ env.SHA256SUM }}
           path: sha256sum.txt
