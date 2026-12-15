@@ -26,9 +26,9 @@ jobs:
           ref: ${{ env.CADDY_VERSION }}
           path: .caddy-bbr
       - run: git -C .caddy-bbr apply "$GITHUB_WORKSPACE/caddy-sing-quic-bbrv1.patch"
-      - uses: actions/setup-go@v6
+      - uses: actions/setup-go@v7
         with:
-          go-version: ^1.26.x
+          go-version: 1.26.x
       - run: go install github.com/caddyserver/xcaddy/cmd/xcaddy@latest
       - run: GOOS=${{ matrix.target_os }} GOARCH=${{ matrix.target_arch }} ~/go/bin/xcaddy build "$CADDY_VERSION" --replace "github.com/caddyserver/caddy/v2=$GITHUB_WORKSPACE/.caddy-bbr" --with "github.com/caddyserver/forwardproxy=$GITHUB_WORKSPACE"
       - name: Pack naiveproxy assets
