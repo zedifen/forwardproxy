@@ -1,5 +1,5 @@
 diff --git a/go.mod b/go.mod
-index 0673617f..540ef399 100644
+index 0673617f..fd5189f9 100644
 --- a/go.mod
 +++ b/go.mod
 @@ -22,7 +22,9 @@ require (
@@ -8,8 +8,8 @@ index 0673617f..540ef399 100644
  	github.com/prometheus/client_golang v1.24.1
 -	github.com/quic-go/quic-go v0.63.0
 +	github.com/quic-go/quic-go v0.66.0
-+	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1
-+	github.com/sagernet/sing-quic v0.7.2-0.20261207120018-5d931954bd65
++	github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261224143104-80da2e178c54
++	github.com/sagernet/sing-quic v0.7.2-0.20270101132043-491059ad51c1
  	github.com/smallstep/certificates v0.30.2
  	github.com/smallstep/nosql v0.8.0
  	github.com/smallstep/truststore v0.13.0
@@ -31,7 +31,7 @@ index 0673617f..540ef399 100644
  	github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 // indirect
  	github.com/prometheus/otlptranslator v1.0.0 // indirect
  	github.com/quic-go/qpack v0.6.0 // indirect
-+	github.com/sagernet/sing v0.9.7-0.20261130041551-abc96ebc087c // indirect
++	github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d // indirect
  	github.com/smallstep/cli-utils v0.12.2 // indirect
  	github.com/smallstep/go-attestation v0.4.4-0.20260814222900-a849f4e2cd68 // indirect
  	github.com/smallstep/linkedca v0.26.0 // indirect
@@ -45,7 +45,7 @@ index 0673617f..540ef399 100644
  	golang.org/x/oauth2 v0.37.0 // indirect
  	google.golang.org/api v0.298.0 // indirect
 diff --git a/go.sum b/go.sum
-index 932e52b3..2cd6d28c 100644
+index 932e52b3..6c1eb63a 100644
 --- a/go.sum
 +++ b/go.sum
 @@ -50,6 +50,8 @@ github.com/alecthomas/chroma/v2 v2.27.0/go.mod h1:NjJ3ciIgrqBNeIkWZ4e46nseoLDslx
@@ -81,12 +81,12 @@ index 932e52b3..2cd6d28c 100644
  github.com/russross/blackfriday v1.5.2/go.mod h1:JO/DiYxRf+HjHt06OyowR9PTA263kcR/rfWxYHBV53g=
  github.com/russross/blackfriday/v2 v2.1.0 h1:JIOH55/0cWyOuilr9/qlrm0BSXldqnqwMsf35Ld67mk=
  github.com/russross/blackfriday/v2 v2.1.0/go.mod h1:+Rmxgy9KzJVeS9/2gXHxylqXiyQDYRxCVz55jmeOWTM=
-+github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1 h1:juZyMBvUThCPPNAU8Ta+S7eQHUIhFZOpJmSnbSdhl+I=
-+github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261130042949-65dfae751cb1/go.mod h1:Zo98Ai4X4V5LfA+9lieDJyoYRQlhMQBvVSWQgD2uNe4=
-+github.com/sagernet/sing v0.9.7-0.20261130041551-abc96ebc087c h1:PQCX8Y6O6Q4rGYfOzEXtvBAkRU9L0sZzlncM0g32eO8=
-+github.com/sagernet/sing v0.9.7-0.20261130041551-abc96ebc087c/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
-+github.com/sagernet/sing-quic v0.7.2-0.20261207120018-5d931954bd65 h1:Ph1ha4HexIUC57ebW0gCXzud2QUHkOkHnzGv2AHm0Jg=
-+github.com/sagernet/sing-quic v0.7.2-0.20261207120018-5d931954bd65/go.mod h1:KeWhvh2LMLjXS92V6DYVdH2xcjHaA1psaCcN2XVEdAk=
++github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261224143104-80da2e178c54 h1:h1zqICKw3bc8ENch76AUKq7gpq+k9dANAvRE/6hA+m8=
++github.com/sagernet/quic-go v0.66.0-sing-box-mod.1.0.20261224143104-80da2e178c54/go.mod h1:Zo98Ai4X4V5LfA+9lieDJyoYRQlhMQBvVSWQgD2uNe4=
++github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d h1:XEg9ingq8LVuwu21IBf+MrXI6wp5eNBgDgj25gB8PIc=
++github.com/sagernet/sing v0.9.7-0.20261228055619-d56611d3a94d/go.mod h1:K3Owt3xPhHugvlnlPPxZJ/exXdaJfEPOTNorGk4AXjo=
++github.com/sagernet/sing-quic v0.7.2-0.20270101132043-491059ad51c1 h1:NsuaZOmvjkrmkOaoVsx3HZajQXma2LL3u4m9WeAsjPk=
++github.com/sagernet/sing-quic v0.7.2-0.20270101132043-491059ad51c1/go.mod h1:wYjTbSyTJDLPwiArzPu30wt8EY2n8SaFmKuPy1uRF9M=
  github.com/schollz/jsonstore v1.1.0 h1:WZBDjgezFS34CHI+myb4s8GGpir3UMpy7vWoCeO0n6E=
  github.com/schollz/jsonstore v1.1.0/go.mod h1:15c6+9guw8vDRyozGjN3FoILt0wpruJk9Pi66vjaZfg=
  github.com/shopspring/decimal v1.4.0 h1:bxl37RwXBklmTi0C79JfXCEBD1cqqHt0bbgBAGFp81k=
